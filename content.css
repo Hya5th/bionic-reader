@@ -1,0 +1,13 @@
+:root {
+  --bionic-opacity: 0.6;
+}
+
+.bionic-processed .bionic-bold {
+  font-weight: 700 !important;
+  opacity: 1 !important;
+}
+
+.bionic-processed .bionic-rest {
+  opacity: var(--bionic-opacity) !important;
+  font-weight: inherit;
+}

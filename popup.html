@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📖 Bionic Reader</h1>
+    <p class="subtitle">Lecture accélérée</p>
+
+    <div class="toggle-row">
+      <span>Activer sur cette page</span>
+      <label class="switch">
+        <input type="checkbox" id="toggle">
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="control">
+      <label for="intensity">Intensité du gras : <span id="intensityValue">50</span>%</label>
+      <input type="range" id="intensity" min="20" max="80" value="50" step="5">
+    </div>
+
+    <div class="control">
+      <label for="opacity">Opacité du reste : <span id="opacityValue">60</span>%</label>
+      <input type="range" id="opacity" min="20" max="100" value="60" step="5">
+    </div>
+
+    <button id="apply">Appliquer</button>
+    <p class="hint">Astuce : recharge la page si l'effet ne s'applique pas immédiatement.</p>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
