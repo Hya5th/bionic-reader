@@ -22,9 +22,6 @@
 
 ## 📸 Preview
 
-> *Add a screenshot here once you have one!*  
-> Example: `![Demo](docs/demo.png)`
-
 **Before:**
 > The quick brown fox jumps over the lazy dog.
 
